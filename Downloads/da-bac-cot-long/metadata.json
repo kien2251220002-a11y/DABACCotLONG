@@ -1,0 +1,6 @@
+{
+  "name": "Da Bac Cot Long",
+  "description": "An interactive, deeply immersive Eastern Bone Dragon night sky experience featuring smooth physics, real-time bone chain IK simulation, star dust trails, parallax starry background, and interactive energy states.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
